@@ -2,12 +2,12 @@
   "name": "disha-ai-functions",
   "description": "Cloud Functions for Disha AI",
   "scripts": {
-    "build": "tsc",
-    "build:watch": "tsc --watch",
-    "dev": "npm run build && firebase emulators:start --only functions",
+    "build": "node init && tsc",
+    "build:watch": "node init && tsc --watch",
+    "dev": "node init && npm run build && firebase emulators:start --only functions",
     "serve": "npm run build && firebase emulators:start --only functions",
     "shell": "npm run build && firebase functions:shell",
-    "start": "npm run shell",
+    "start": "node init && npm run shell",
     "deploy": "firebase deploy --only functions",
     "logs": "firebase functions:log"
   },
